@@ -21,3 +21,8 @@ no-permission-message: '&4You do not have permission to do that'
 
 # That's it, end of config !
 ```
+
+### Notice:
+* The "-near" in the config here might appear as "near" in your config, but that won't affect the plugin in fact.
+* Also, the `-near` selector is selecting players in a range of `near-area`'s value , in the perspective of executor
+* When using `-near` selector as a player, youself will also be included, so keep that in mine
