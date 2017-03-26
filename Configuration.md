@@ -1,3 +1,5 @@
+## Main configuration file
+
 ```yml
 # +---------------------------+
 # | Minecart No Escape Config |
