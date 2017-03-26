@@ -1,4 +1,4 @@
-## Main configuration file
+## Config.yml
 
 ```yml
 # +---------------------------+
